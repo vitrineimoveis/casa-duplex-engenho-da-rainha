@@ -1,0 +1,1 @@
+# Casa Duplex com Terraço no Engenho da Rainha\n\nLanding page imobiliária — R$ 280.000,00. Corretor Felipe Machado, WhatsApp (21) 99789-5520.\n\nPágina estática em `index.html` (imagens reais do imóvel incorporadas).\n
